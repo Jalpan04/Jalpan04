@@ -1,78 +1,57 @@
-# Hi there, I'm Jalpan Vyas
-
-I'm a developer who loves building things that live on the web and exploring the depths of Artificial Intelligence. My work spans from crafting efficient web applications to training neural networks and creating game engines from scratch.
-
-Currently working on AI-powered applications and custom development tools  
-Exploring deep learning, LLMs, and agentic AI workflows  
-Always excited about turning complex ideas into elegant code
-
----
-
-## Tech Stack
-
-### Languages
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=c-sharp&logoColor=white)
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=white)
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=flat&logo=rust&logoColor=orange)
-![R](https://img.shields.io/badge/-R-276DC3?style=flat&logo=r&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
-
-### Web Development
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/-Django-092E20?style=flat&logo=django&logoColor=white)
-![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-
-### AI & Machine Learning
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/-Keras-D00000?style=flat&logo=keras&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/-Scikit_Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/-LangGraph-333333?style=flat)
-![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
-
-### Tools & Platforms
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
-![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![Pygame](https://img.shields.io/badge/-Pygame-333333?style=flat)
-
----
-
-## Let's Connect
-
-I'm always interested in collaborating on innovative projects, especially those involving AI, web development, or creative coding. Feel free to reach out!
-
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://jalpan04.dev)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jalpan-vyas/)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jalpan2104@gmail.com)
-
----
-
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Jalpan04&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Jalpan Vyas" src="./assets/hero-light.svg" width="100%" />
+  </picture>
 </div>
 
+<br />
+
+Computer Science undergraduate at Unitedworld Institute of Technology and trainee at **Vastu Shilpa Sangath**, applying software engineering and computational workflows to architectural practice. Previously an AI/ML intern at **BISAG-N**.
+
+I build local-first inference pipelines, compilers and shells in Rust and Python, and procedural 3D engines in C++.
+
+[`jalpan.dev`](https://jalpan.dev) · [`Hugging Face`](https://huggingface.co/jalpan04) · [`ORCID`](https://orcid.org/0009-0006-8154-4545) · [`Medium`](https://medium.com/@jalpan04)
+
+<br />
+
+### Most Committed Repositories
+
 <div align="center">
-  
-  **"Building the future, one commit at a time."**
-  
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/repos-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/repos-light.svg" />
+    <img alt="Most Committed Repositories" src="./assets/repos-light.svg" width="100%" />
+  </picture>
+</div>
+
+<br />
+
+### Technologies & Languages
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img alt="Technology Distribution" src="./assets/stack-light.svg" width="100%" />
+  </picture>
+</div>
+
+<br />
+
+### Selected Systems & Research
+
+| Domain | Work | Stack |
+| :--- | :--- | :--- |
+| Local-First AI | **DocRAFT** — Multimodal RAG platform with layout parsing and reranking | `Python` `Qdrant` `Ollama` `LangGraph` |
+| Model Tuning | **Ulysses (7B)** — Two-phase CPT and QLoRA DevOps model (`jalpan04/Ulysses`) | `PyTorch` `Qwen2.5-Coder` `GGUF` |
+| Systems & CLI | **smash** & **LiteGit** — Cross-platform AI shell and Git implementation from scratch | `Rust` `ONNX Runtime` `Python` |
+| 3D & Graphics | **The Brutalist Void** & **NEUI** — Procedural Raylib worlds and Skia GPU UI toolkit | `C++17` `Raylib` `Skia` `Rhino/Grasshopper` |
+| Publications | **ExecDraw** (IEEE CICON) · **WDS-NET** (IC3AI) · **LEKH-Net** (IEEE) | `Program Synthesis` `CV` `NLP` |
+
+<br />
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/3D8B8B/Jalpan04" alt="Jalpan04 Contribution Graph" width="100%" />
 </div>
