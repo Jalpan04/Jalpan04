@@ -12,16 +12,16 @@ Computer Science undergraduate at Unitedworld Institute of Technology and traine
 
 I build local-first AI systems, tools in Rust and Python, and procedural graphics.
 
-[`jalpan.dev`](https://jalpan.dev) · [`Hugging Face`](https://huggingface.co/jalpan04) · [`ORCID 0009-0006-8154-4545`](https://orcid.org/0009-0006-8154-4545) · [`Medium`](https://medium.com/@jalpan04)
+[`jalpan.dev`](https://jalpan.dev) · [`Hugging Face`](https://huggingface.co/jalpan04) · [`Medium`](https://medium.com/@jalpan04)
 
 <br />
 
 ### Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-23232A?style=flat&logo=linkedin&logoColor=EAE2D3&labelColor=3D8B8B)](https://www.linkedin.com/in/jalpan04)
-[![GitHub](https://img.shields.io/badge/GitHub-23232A?style=flat&logo=github&logoColor=EAE2D3&labelColor=5C5852)](https://github.com/Jalpan04)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--8154--4545-23232A?style=flat&logo=orcid&logoColor=EAE2D3&labelColor=81B29A)](https://orcid.org/0009-0006-8154-4545)
-[![Gmail](https://img.shields.io/badge/Gmail-23232A?style=flat&logo=gmail&logoColor=EAE2D3&labelColor=C9775B)](mailto:jalpan2104@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E2440?style=flat&logo=linkedin&logoColor=EAE2D3&labelColor=365F6B)](https://www.linkedin.com/in/jalpan04)
+[![GitHub](https://img.shields.io/badge/GitHub-1E2440?style=flat&logo=github&logoColor=EAE2D3&labelColor=2B3252)](https://github.com/Jalpan04)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--8154--4545-1E2440?style=flat&logo=orcid&logoColor=EAE2D3&labelColor=3F594C)](https://orcid.org/0009-0006-8154-4545)
+[![Gmail](https://img.shields.io/badge/Gmail-1E2440?style=flat&logo=gmail&logoColor=EAE2D3&labelColor=9E4738)](mailto:jalpan2104@gmail.com)
 
 <br />
 
@@ -39,58 +39,6 @@ I build local-first AI systems, tools in Rust and Python, and procedural graphic
 
 ### Tech Stack
 
-#### Languages
-![Python](https://img.shields.io/badge/Python-23232A?style=flat&logo=python&logoColor=EAE2D3&labelColor=5C768D)
-![C](https://img.shields.io/badge/C-23232A?style=flat&logo=c&logoColor=EAE2D3&labelColor=5C5852)
-![C++](https://img.shields.io/badge/C++-23232A?style=flat&logo=cplusplus&logoColor=EAE2D3&labelColor=C9775B)
-![Rust](https://img.shields.io/badge/Rust-23232A?style=flat&logo=rust&logoColor=EAE2D3&labelColor=3D8B8B)
-![JavaScript](https://img.shields.io/badge/JavaScript-23232A?style=flat&logo=javascript&logoColor=EAE2D3&labelColor=81B29A)
-![TypeScript](https://img.shields.io/badge/TypeScript-23232A?style=flat&logo=typescript&logoColor=EAE2D3&labelColor=5C768D)
-![C#](https://img.shields.io/badge/C%23-23232A?style=flat&logo=csharp&logoColor=EAE2D3&labelColor=5C5852)
-![SQL](https://img.shields.io/badge/SQL-23232A?style=flat&logo=postgresql&logoColor=EAE2D3&labelColor=3D8B8B)
-![Shell](https://img.shields.io/badge/Shell-23232A?style=flat&logo=gnubash&logoColor=EAE2D3&labelColor=5C5852)
-![R](https://img.shields.io/badge/R-23232A?style=flat&logo=r&logoColor=EAE2D3&labelColor=81B29A)
-![HTML5](https://img.shields.io/badge/HTML5-23232A?style=flat&logo=html5&logoColor=EAE2D3&labelColor=C9775B)
-![CSS3](https://img.shields.io/badge/CSS3-23232A?style=flat&logo=css3&logoColor=EAE2D3&labelColor=5C768D)
-
-#### Frameworks & AI
-![PyTorch](https://img.shields.io/badge/PyTorch-23232A?style=flat&logo=pytorch&logoColor=EAE2D3&labelColor=C9775B)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-23232A?style=flat&logo=tensorflow&logoColor=EAE2D3&labelColor=5C5852)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-23232A?style=flat&logo=scikitlearn&logoColor=EAE2D3&labelColor=81B29A)
-![OpenCV](https://img.shields.io/badge/OpenCV-23232A?style=flat&logo=opencv&logoColor=EAE2D3&labelColor=3D8B8B)
-![LangChain](https://img.shields.io/badge/LangChain-23232A?style=flat&labelColor=5C768D)
-![LangGraph](https://img.shields.io/badge/LangGraph-23232A?style=flat&labelColor=3D8B8B)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-23232A?style=flat&labelColor=81B29A)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-23232A?style=flat&logo=huggingface&logoColor=EAE2D3&labelColor=C9775B)
-![FastAPI](https://img.shields.io/badge/FastAPI-23232A?style=flat&logo=fastapi&logoColor=EAE2D3&labelColor=3D8B8B)
-![Flask](https://img.shields.io/badge/Flask-23232A?style=flat&logo=flask&logoColor=EAE2D3&labelColor=5C5852)
-![Django](https://img.shields.io/badge/Django-23232A?style=flat&logo=django&logoColor=EAE2D3&labelColor=81B29A)
-![React](https://img.shields.io/badge/React-23232A?style=flat&logo=react&logoColor=EAE2D3&labelColor=5C768D)
-![Next.js](https://img.shields.io/badge/Next.js-23232A?style=flat&logo=nextdotjs&logoColor=EAE2D3&labelColor=5C5852)
-![Node.js](https://img.shields.io/badge/Node.js-23232A?style=flat&logo=nodedotjs&logoColor=EAE2D3&labelColor=81B29A)
-![.NET](https://img.shields.io/badge/.NET-23232A?style=flat&logo=dotnet&logoColor=EAE2D3&labelColor=5C768D)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-23232A?style=flat&logo=tailwindcss&logoColor=EAE2D3&labelColor=3D8B8B)
-![Pygame](https://img.shields.io/badge/Pygame-23232A?style=flat&labelColor=C9775B)
-![Streamlit](https://img.shields.io/badge/Streamlit-23232A?style=flat&logo=streamlit&logoColor=EAE2D3&labelColor=5C5852)
-
-#### Databases & Tools
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-23232A?style=flat&logo=postgresql&logoColor=EAE2D3&labelColor=5C768D)
-![MongoDB](https://img.shields.io/badge/MongoDB-23232A?style=flat&logo=mongodb&logoColor=EAE2D3&labelColor=81B29A)
-![SQLite](https://img.shields.io/badge/SQLite-23232A?style=flat&logo=sqlite&logoColor=EAE2D3&labelColor=5C5852)
-![Qdrant](https://img.shields.io/badge/Qdrant-23232A?style=flat&labelColor=3D8B8B)
-![Ollama](https://img.shields.io/badge/Ollama-23232A?style=flat&labelColor=C9775B)
-![Docker](https://img.shields.io/badge/Docker-23232A?style=flat&logo=docker&logoColor=EAE2D3&labelColor=5C768D)
-![Git](https://img.shields.io/badge/Git-23232A?style=flat&logo=git&logoColor=EAE2D3&labelColor=C9775B)
-![GitHub](https://img.shields.io/badge/GitHub-23232A?style=flat&logo=github&logoColor=EAE2D3&labelColor=5C5852)
-![Linux](https://img.shields.io/badge/Linux-23232A?style=flat&logo=linux&logoColor=EAE2D3&labelColor=81B29A)
-![n8n](https://img.shields.io/badge/n8n-23232A?style=flat&labelColor=3D8B8B)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-23232A?style=flat&logo=ffmpeg&logoColor=EAE2D3&labelColor=5C5852)
-![Jupyter](https://img.shields.io/badge/Jupyter-23232A?style=flat&logo=jupyter&logoColor=EAE2D3&labelColor=C9775B)
-
-<br />
-
-### Technologies & Languages
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
@@ -98,6 +46,56 @@ I build local-first AI systems, tools in Rust and Python, and procedural graphic
     <img alt="Technology Distribution" src="./assets/stack-light.svg" width="100%" />
   </picture>
 </div>
+
+<br />
+
+#### Languages
+![Python](https://img.shields.io/badge/Python-1E2440?style=flat&logo=python&logoColor=EAE2D3&labelColor=365F6B)
+![C](https://img.shields.io/badge/C-1E2440?style=flat&logo=c&logoColor=EAE2D3&labelColor=2B3252)
+![C++](https://img.shields.io/badge/C++-1E2440?style=flat&logo=cplusplus&logoColor=EAE2D3&labelColor=9E4738)
+![Rust](https://img.shields.io/badge/Rust-1E2440?style=flat&logo=rust&logoColor=EAE2D3&labelColor=365F6B)
+![JavaScript](https://img.shields.io/badge/JavaScript-1E2440?style=flat&logo=javascript&logoColor=EAE2D3&labelColor=3F594C)
+![TypeScript](https://img.shields.io/badge/TypeScript-1E2440?style=flat&logo=typescript&logoColor=EAE2D3&labelColor=4A4379)
+![C#](https://img.shields.io/badge/C%23-1E2440?style=flat&logo=csharp&logoColor=EAE2D3&labelColor=5E4C78)
+![SQL](https://img.shields.io/badge/SQL-1E2440?style=flat&logo=postgresql&logoColor=EAE2D3&labelColor=365F6B)
+![Shell](https://img.shields.io/badge/Shell-1E2440?style=flat&logo=gnubash&logoColor=EAE2D3&labelColor=2B3252)
+![R](https://img.shields.io/badge/R-1E2440?style=flat&logo=r&logoColor=EAE2D3&labelColor=3F594C)
+![HTML5](https://img.shields.io/badge/HTML5-1E2440?style=flat&logo=html5&logoColor=EAE2D3&labelColor=9E4738)
+![CSS3](https://img.shields.io/badge/CSS3-1E2440?style=flat&logo=css3&logoColor=EAE2D3&labelColor=4A4379)
+
+#### Frameworks & AI
+![PyTorch](https://img.shields.io/badge/PyTorch-1E2440?style=flat&logo=pytorch&logoColor=EAE2D3&labelColor=9E4738)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-1E2440?style=flat&logo=tensorflow&logoColor=EAE2D3&labelColor=5E4C78)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1E2440?style=flat&logo=scikitlearn&logoColor=EAE2D3&labelColor=3F594C)
+![OpenCV](https://img.shields.io/badge/OpenCV-1E2440?style=flat&logo=opencv&logoColor=EAE2D3&labelColor=365F6B)
+![LangChain](https://img.shields.io/badge/LangChain-1E2440?style=flat&labelColor=4A4379)
+![LangGraph](https://img.shields.io/badge/LangGraph-1E2440?style=flat&labelColor=365F6B)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-1E2440?style=flat&labelColor=3F594C)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1E2440?style=flat&logo=huggingface&logoColor=EAE2D3&labelColor=9E4738)
+![FastAPI](https://img.shields.io/badge/FastAPI-1E2440?style=flat&logo=fastapi&logoColor=EAE2D3&labelColor=365F6B)
+![Flask](https://img.shields.io/badge/Flask-1E2440?style=flat&logo=flask&logoColor=EAE2D3&labelColor=2B3252)
+![Django](https://img.shields.io/badge/Django-1E2440?style=flat&logo=django&logoColor=EAE2D3&labelColor=3F594C)
+![React](https://img.shields.io/badge/React-1E2440?style=flat&logo=react&logoColor=EAE2D3&labelColor=4A4379)
+![Next.js](https://img.shields.io/badge/Next.js-1E2440?style=flat&logo=nextdotjs&logoColor=EAE2D3&labelColor=2B3252)
+![Node.js](https://img.shields.io/badge/Node.js-1E2440?style=flat&logo=nodedotjs&logoColor=EAE2D3&labelColor=3F594C)
+![.NET](https://img.shields.io/badge/.NET-1E2440?style=flat&logo=dotnet&logoColor=EAE2D3&labelColor=5E4C78)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1E2440?style=flat&logo=tailwindcss&logoColor=EAE2D3&labelColor=365F6B)
+![Pygame](https://img.shields.io/badge/Pygame-1E2440?style=flat&labelColor=9E4738)
+![Streamlit](https://img.shields.io/badge/Streamlit-1E2440?style=flat&logo=streamlit&logoColor=EAE2D3&labelColor=2B3252)
+
+#### Databases & Tools
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E2440?style=flat&logo=postgresql&logoColor=EAE2D3&labelColor=4A4379)
+![MongoDB](https://img.shields.io/badge/MongoDB-1E2440?style=flat&logo=mongodb&logoColor=EAE2D3&labelColor=3F594C)
+![SQLite](https://img.shields.io/badge/SQLite-1E2440?style=flat&logo=sqlite&logoColor=EAE2D3&labelColor=2B3252)
+![Qdrant](https://img.shields.io/badge/Qdrant-1E2440?style=flat&labelColor=365F6B)
+![Ollama](https://img.shields.io/badge/Ollama-1E2440?style=flat&labelColor=9E4738)
+![Docker](https://img.shields.io/badge/Docker-1E2440?style=flat&logo=docker&logoColor=EAE2D3&labelColor=4A4379)
+![Git](https://img.shields.io/badge/Git-1E2440?style=flat&logo=git&logoColor=EAE2D3&labelColor=9E4738)
+![GitHub](https://img.shields.io/badge/GitHub-1E2440?style=flat&logo=github&logoColor=EAE2D3&labelColor=2B3252)
+![Linux](https://img.shields.io/badge/Linux-1E2440?style=flat&logo=linux&logoColor=EAE2D3&labelColor=3F594C)
+![n8n](https://img.shields.io/badge/n8n-1E2440?style=flat&labelColor=365F6B)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-1E2440?style=flat&logo=ffmpeg&logoColor=EAE2D3&labelColor=2B3252)
+![Jupyter](https://img.shields.io/badge/Jupyter-1E2440?style=flat&logo=jupyter&logoColor=EAE2D3&labelColor=9E4738)
 
 <br />
 
