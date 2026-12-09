@@ -12,15 +12,16 @@ Computer Science undergraduate at Unitedworld Institute of Technology and traine
 
 I build local-first AI systems, tools in Rust and Python, and procedural graphics.
 
-[`jalpan.dev`](https://jalpan.dev) · [`Hugging Face`](https://huggingface.co/jalpan04) · [`Medium`](https://medium.com/@jalpan04)
-
 <br />
 
 ### Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E2440?style=flat&logo=linkedin&logoColor=EAE2D3&labelColor=365F6B)](https://www.linkedin.com/in/jalpan04)
+[![jalpan.dev](https://img.shields.io/badge/jalpan.dev-1E2440?style=flat&logo=safari&logoColor=EAE2D3&labelColor=4A4379)](https://jalpan.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E2440?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nI0VBRTJEMyc%2BPHBhdGggZD0nTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3onLz48L3N2Zz4%3D&labelColor=365F6B)](https://www.linkedin.com/in/jalpan04)
 [![GitHub](https://img.shields.io/badge/GitHub-1E2440?style=flat&logo=github&logoColor=EAE2D3&labelColor=2B3252)](https://github.com/Jalpan04)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1E2440?style=flat&logo=huggingface&logoColor=EAE2D3&labelColor=9E4738)](https://huggingface.co/jalpan04)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--8154--4545-1E2440?style=flat&logo=orcid&logoColor=EAE2D3&labelColor=3F594C)](https://orcid.org/0009-0006-8154-4545)
+[![Medium](https://img.shields.io/badge/Medium-1E2440?style=flat&logo=medium&logoColor=EAE2D3&labelColor=5E4C78)](https://medium.com/@jalpan04)
 [![Gmail](https://img.shields.io/badge/Gmail-1E2440?style=flat&logo=gmail&logoColor=EAE2D3&labelColor=9E4738)](mailto:jalpan2104@gmail.com)
 
 <br />
