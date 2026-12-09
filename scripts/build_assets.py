@@ -1361,14 +1361,10 @@ def generate_hero_svg(theme_name, t):
         f'<g clip-path="url(#{pid})">',
     ]
 
-    # Sky and sweeping clouds
+    # Sky
     sky_cols = sky_colors(t["sky_top"], t["sky_bot"], 11, 0.9)
     o.append(bands(6, 6, 828, HZ - 6, sky_cols, seed=3))
     o.append(starfield(6, 6, 828, 150, t, seed=5, n=110))
-    cl = mix(t["sky_bot"], "#FFFFFF" if not t["stars"] else t["sky_top"], 0.62)
-    o.append(cloud(565, 62, 230, t, mix(cl, sky_cols[4], 0.25), stretch=0.95))
-    o.append(cloud(175, 168, 250, t, mix(cl, sky_cols[8], 0.28), stretch=0.85))
-    o.append(cloud(755, 164, 195, t, mix(cl, sky_cols[8], 0.28), stretch=0.85))
 
     # Ringed planet
     o.append(planet(708, 92, 44, t, tilt=-16))
@@ -1448,11 +1444,9 @@ def vignette(kind, w, h, t, seed, accent):
     ink = t["ink"]
     hz = h * 0.6
     cols = sky_colors(t["sky_top"], t["sky_bot"], 6, 0.9)
-    cl = mix(t["sky_bot"], "#FFFFFF" if not t["stars"] else t["sky_top"], 0.62)
     o = [
         bands(0, 0, w, hz, cols, seed=seed, dot=1.8),
         starfield(0, 0, w, hz * 0.8, t, seed=seed, n=40),
-        cloud(w * 0.48, hz * 0.34, w * 0.38, t, mix(cl, cols[2], 0.25), stretch=0.8),
     ]
     far = skyline(0, w, hz + 2, 4, 16, seed=seed + 3, wmin=18, wmax=44, spires=0.3)
     gcols = [mix(t["g1"], t["sky_bot"], 0.5), t["g1"], t["g1"]]
@@ -1548,11 +1542,8 @@ def generate_stack_svg(theme_name, t, languages):
         f'<g clip-path="url(#{pid})">',
     ]
     cols = sky_colors(t["sky_top"], t["sky_bot"], 10, 0.9)
-    cl = mix(t["sky_bot"], "#FFFFFF" if not t["stars"] else t["sky_top"], 0.62)
     o.append(bands(6, 6, 828, HZ - 6, cols, seed=9))
     o.append(starfield(6, 6, 828, 120, t, seed=15, n=80))
-    o.append(cloud(245, 76, 190, t, mix(cl, cols[3], 0.25), stretch=0.85))
-    o.append(cloud(505, 64, 155, t, mix(cl, cols[2], 0.25), stretch=0.8))
     o.append(sun_disc(696, 102, 24, t))
     far = skyline(6, 834, HZ + 3, 8, 34, seed=33, spires=0.3)
     o.append(haze_skyline(far, t, t["far"], 35, cols[-1]))
