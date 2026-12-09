@@ -25,14 +25,51 @@ I build local-first AI systems, tools in Rust and Python, and procedural graphic
 
 <br />
 
-### Most Committed Repositories
+### Top Repositories
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/repos-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/repos-light.svg" />
-    <img alt="Most Committed Repositories" src="./assets/repos-light.svg" width="100%" />
-  </picture>
+  <a href="https://github.com/ayoitssmit/DocRAFT">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-1-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-1-light.svg" />
+      <img alt="ayoitssmit/DocRAFT" src="./assets/repo-1-light.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/Jalpan04/Shilp-Sahi">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-2-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-2-light.svg" />
+      <img alt="Jalpan04/Shilp-Sahi" src="./assets/repo-2-light.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/Jalpan04/FedMedDx">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-3-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-3-light.svg" />
+      <img alt="Jalpan04/FedMedDx" src="./assets/repo-3-light.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/Jalpan04/aspisengine">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-4-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-4-light.svg" />
+      <img alt="Jalpan04/aspisengine" src="./assets/repo-4-light.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/Jalpan04/hashi">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-5-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-5-light.svg" />
+      <img alt="Jalpan04/hashi" src="./assets/repo-5-light.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/Jalpan04/ojas">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-6-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-6-light.svg" />
+      <img alt="Jalpan04/ojas" src="./assets/repo-6-light.svg" width="49%" />
+    </picture>
+  </a>
 </div>
 
 <br />

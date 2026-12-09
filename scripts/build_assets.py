@@ -65,32 +65,65 @@ THEMES = {
     },
 }
 
+TOP_REPOS = [
+    ("ayoitssmit", "DocRAFT"),
+    ("Jalpan04", "Shilp-Sahi"),
+    ("Jalpan04", "FedMedDx"),
+    ("Jalpan04", "aspisengine"),
+    ("Jalpan04", "hashi"),
+    ("Jalpan04", "ojas"),
+]
+
 # Fallback data in case the script is run locally without a GITHUB_TOKEN
 FALLBACK_DATA = {
     "repos": [
         {
+            "owner": "ayoitssmit",
             "name": "DocRAFT",
             "desc": "Local-first multimodal RAG with Docling, Qdrant, and Granite Vision.",
             "lang": "Python",
+            "stars": 0,
             "commits": 148,
         },
         {
-            "name": "smash",
-            "desc": "Cross-platform AI shell in Rust with embedded ONNX NLP translation.",
+            "owner": "Jalpan04",
+            "name": "Shilp-Sahi",
+            "desc": "Architectural site analysis, GIS automation, and Archicad BIM workflows.",
+            "lang": "Python",
+            "stars": 0,
+            "commits": 40,
+        },
+        {
+            "owner": "Jalpan04",
+            "name": "FedMedDx",
+            "desc": "Federated learning for multi-modal medical diagnostics with Grad-CAM.",
+            "lang": "Python",
+            "stars": 0,
+            "commits": 35,
+        },
+        {
+            "owner": "Jalpan04",
+            "name": "aspisengine",
+            "desc": "Minimalist Python-based 2D game engine with ECS and Pymunk physics.",
+            "lang": "Python",
+            "stars": 0,
+            "commits": 55,
+        },
+        {
+            "owner": "Jalpan04",
+            "name": "hashi",
+            "desc": "Local-first Android and PC personal capture and archive pipeline.",
             "lang": "Rust",
-            "commits": 112,
-        },
-        {
-            "name": "Brutalist-Void",
-            "desc": "Procedural 3D architectural exploration built in C++17 and Raylib.",
-            "lang": "C++",
-            "commits": 89,
-        },
-        {
-            "name": "Hashi",
-            "desc": "Personal capture and 1:00 AM batch pipeline in Rust, Tauri, and SQLite.",
-            "lang": "TypeScript",
+            "stars": 0,
             "commits": 76,
+        },
+        {
+            "owner": "Jalpan04",
+            "name": "ojas",
+            "desc": "Local-first autonomous AI developer agent powered by LangGraph and Ollama.",
+            "lang": "Python",
+            "stars": 0,
+            "commits": 41,
         },
     ],
     "languages": [
@@ -114,24 +147,34 @@ def fetch_github_data():
     if not TOKEN:
         return FALLBACK_DATA
 
-    query = """
-    query($login: String!) {
-      user(login: $login) {
-        repositories(first: 40, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, orderBy: {field: PUSHED_AT, direction: DESC}) {
-          nodes {
+    repo_aliases = "\n".join(
+        f'  r{idx}: repository(owner: "{owner}", name: "{name}") {{\n'
+        f'    name\n'
+        f'    owner {{ login }}\n'
+        f'    description\n'
+        f'    stargazerCount\n'
+        f'    primaryLanguage {{ name }}\n'
+        f'    defaultBranchRef {{\n'
+        f'      target {{ ... on Commit {{ history {{ totalCount }} }} }}\n'
+        f'    }}\n'
+        f'  }}'
+        for idx, (owner, name) in enumerate(TOP_REPOS)
+    )
+
+    query = f"""
+    query($login: String!) {{
+      user(login: $login) {{
+        repositories(first: 40, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, orderBy: {{field: PUSHED_AT, direction: DESC}}) {{
+          nodes {{
             name
-            description
-            primaryLanguage { name }
-            languages(first: 6, orderBy: {field: SIZE, direction: DESC}) {
-              edges { size node { name } }
-            }
-            defaultBranchRef {
-              target { ... on Commit { history { totalCount } } }
-            }
-          }
-        }
-      }
-    }
+            languages(first: 6, orderBy: {{field: SIZE, direction: DESC}}) {{
+              edges {{ size node {{ name }} }}
+            }}
+          }}
+        }}
+      }}
+{repo_aliases}
+    }}
     """
     req = urllib.request.Request(
         "https://api.github.com/graphql",
@@ -148,29 +191,42 @@ def fetch_github_data():
     except Exception:
         return FALLBACK_DATA
 
-    nodes = payload.get("data", {}).get("user", {}).get("repositories", {}).get("nodes", [])
-    if not nodes:
-        return FALLBACK_DATA
+    data_root = payload.get("data") or {}
+    nodes = data_root.get("user", {}).get("repositories", {}).get("nodes", [])
 
-    repo_list, lang_bytes = [], {}
+    lang_bytes = {}
     for repo in nodes:
         if repo["name"].lower() == USERNAME.lower():
             continue
-        branch = repo.get("defaultBranchRef")
-        commits = 0
-        if branch and branch.get("target") and branch["target"].get("history"):
-            commits = branch["target"]["history"]["totalCount"]
-        primary = repo["primaryLanguage"]["name"] if repo.get("primaryLanguage") else "Text"
-        desc = repo.get("description") or "Systems and computational architecture experiment."
-        repo_list.append({"name": repo["name"], "desc": desc, "lang": primary, "commits": commits})
         for edge in repo.get("languages", {}).get("edges", []):
             lname = edge["node"]["name"]
             if lname in ("HTML", "CSS", "Jupyter Notebook", "Makefile"):
                 continue
             lang_bytes[lname] = lang_bytes.get(lname, 0) + edge["size"]
 
-    repo_list.sort(key=lambda r: r["commits"], reverse=True)
-    top_repos = repo_list[:4] if len(repo_list) >= 4 else FALLBACK_DATA["repos"]
+    top_repos = []
+    for idx, (owner, name) in enumerate(TOP_REPOS):
+        fb = FALLBACK_DATA["repos"][idx]
+        rnode = data_root.get(f"r{idx}")
+        if not rnode:
+            top_repos.append(fb)
+            continue
+        branch = rnode.get("defaultBranchRef")
+        commits = fb["commits"]
+        if branch and branch.get("target") and branch["target"].get("history"):
+            commits = branch["target"]["history"]["totalCount"]
+        primary = rnode["primaryLanguage"]["name"] if rnode.get("primaryLanguage") else fb["lang"]
+        desc = rnode.get("description") or fb["desc"]
+        stars = rnode.get("stargazerCount", 0)
+        top_repos.append({
+            "owner": rnode.get("owner", {}).get("login", owner),
+            "name": rnode.get("name", name),
+            "desc": desc,
+            "lang": primary,
+            "stars": stars,
+            "commits": commits,
+        })
+
     total_bytes = sum(lang_bytes.values()) or 1
     sorted_langs = sorted(lang_bytes.items(), key=lambda x: x[1], reverse=True)[:6]
     top_langs = [(n, round((s / total_bytes) * 100, 1)) for n, s in sorted_langs]
@@ -1496,35 +1552,35 @@ def vignette(kind, w, h, t, seed, accent):
     return "".join(o)
 
 
-def generate_repos_svg(theme_name, t, repos):
-    W, card_w, card_h, vig_h = 840, 408, 170, 80
-    positions = [(6, 6), (426, 6), (6, 188), (426, 188)]
-    H = 364
-    o = [svg_open(W, H), f'<rect width="{W}" height="{H}" fill="{t["bg"]}"/>']
-    for idx, repo in enumerate(repos[:4]):
-        x, y = positions[idx]
-        accent = t["accents"][idx % len(t["accents"])]
-        d1 = wrap_text(repo["desc"], max_chars=50, max_lines=2)
-        l1, l2 = (esc(d1[0]) if d1 else ""), (esc(d1[1]) if len(d1) > 1 else "")
-        cid = f"card-{theme_name}-{idx}"
-        o.append(f'<g transform="translate({x} {y})">')
-        o.append(f'<clipPath id="{cid}"><rect x="0" y="0" width="{card_w}" height="{vig_h}"/></clipPath>')
-        o.append(f'<rect width="{card_w}" height="{card_h}" rx="2" fill="{t["panel"]}"/>')
-        o.append(f'<g clip-path="url(#{cid})">{vignette(idx % 4, card_w, vig_h, t, 100 + idx * 17, accent)}</g>')
-        o.append(f'<rect x="10" y="9" width="28" height="16" fill="{t["panel"]}" stroke="{t["frame"]}" stroke-width="1.2"/>')
-        o.append(f'<text x="24" y="20.5" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{t["text"]}">0{idx + 1}</text>')
-        o.append(f'<line x1="0" y1="{vig_h}" x2="{card_w}" y2="{vig_h}" stroke="{t["frame"]}" stroke-width="1.5"/>')
-        o.append(f'<rect x="0" y="{vig_h}" width="{card_w}" height="28" fill="{t["strip"]}"/>')
-        o.append(f'<line x1="0" y1="{vig_h + 28}" x2="{card_w}" y2="{vig_h + 28}" stroke="{t["frame"]}" stroke-width="1.2"/>')
-        o.append(f'<rect x="14" y="{vig_h + 8}" width="12" height="12" fill="{accent}" stroke="{t["frame"]}" stroke-width="1.3"/>')
-        o.append(f'<text x="34" y="{vig_h + 19}" font-family="{MONO}" font-size="13.5" font-weight="700" fill="{t["text"]}">{esc(repo["name"])}</text>')
-        o.append(f'<text x="{card_w - 14}" y="{vig_h + 18.5}" text-anchor="end" font-family="{MONO}" font-size="11.5" font-weight="600" fill="{t["text"]}">{repo["commits"]} COMMITS</text>')
-        o.append(f'<text x="14" y="{vig_h + 47}" font-family="{SANS}" font-size="12.5" fill="{t["text"]}">{l1}</text>')
-        o.append(f'<text x="14" y="{vig_h + 63}" font-family="{SANS}" font-size="12.5" fill="{t["text"]}">{l2}</text>')
-        o.append(f'<text x="14" y="{card_h - 9}" font-family="{MONO}" font-size="10.5" fill="{t["muted"]}">PRIMARY · {esc(repo["lang"].upper())}</text>')
-        o.append(f'<rect width="{card_w}" height="{card_h}" rx="2" fill="none" stroke="{t["frame"]}" stroke-width="1.7"/>')
-        o.append("</g>")
-    o.append("</svg>")
+def generate_repo_card_svg(theme_name, t, repo, idx):
+    card_w, card_h, vig_h = 408, 170, 80
+    accent = t["accents"][idx % len(t["accents"])]
+    d1 = wrap_text(repo["desc"], max_chars=50, max_lines=2)
+    l1, l2 = (esc(d1[0]) if d1 else ""), (esc(d1[1]) if len(d1) > 1 else "")
+    cid = f"card-{theme_name}-{idx}"
+    stat_label = f'★ {repo["stars"]}' if repo.get("stars", 0) > 0 else f'{repo["commits"]} COMMITS'
+    title = repo["name"] if repo.get("owner", USERNAME).lower() == USERNAME.lower() else f'{repo["owner"]}/{repo["name"]}'
+
+    o = [
+        svg_open(card_w, card_h),
+        f'<clipPath id="{cid}"><rect x="0" y="0" width="{card_w}" height="{vig_h}"/></clipPath>',
+        f'<rect width="{card_w}" height="{card_h}" rx="2" fill="{t["panel"]}"/>',
+        f'<g clip-path="url(#{cid})">{vignette(idx % 4, card_w, vig_h, t, 100 + idx * 17, accent)}</g>',
+        f'<rect x="10" y="9" width="28" height="16" fill="{t["panel"]}" stroke="{t["frame"]}" stroke-width="1.2"/>',
+        f'<text x="24" y="20.5" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{t["text"]}">0{idx + 1}</text>',
+        f'<line x1="0" y1="{vig_h}" x2="{card_w}" y2="{vig_h}" stroke="{t["frame"]}" stroke-width="1.5"/>',
+        f'<rect x="0" y="{vig_h}" width="{card_w}" height="28" fill="{t["strip"]}"/>',
+        f'<line x1="0" y1="{vig_h + 28}" x2="{card_w}" y2="{vig_h + 28}" stroke="{t["frame"]}" stroke-width="1.2"/>',
+        f'<rect x="14" y="{vig_h + 8}" width="12" height="12" fill="{accent}" stroke="{t["frame"]}" stroke-width="1.3"/>',
+        f'<text x="34" y="{vig_h + 19}" font-family="{MONO}" font-size="13.5" font-weight="700" fill="{t["text"]}">{esc(title)}</text>',
+        f'<text x="{card_w - 14}" y="{vig_h + 18.5}" text-anchor="end" font-family="{MONO}" font-size="11.5" font-weight="600" fill="{t["text"]}">{stat_label}</text>',
+        f'<text x="14" y="{vig_h + 47}" font-family="{SANS}" font-size="12.5" fill="{t["text"]}">{l1}</text>',
+        f'<text x="14" y="{vig_h + 63}" font-family="{SANS}" font-size="12.5" fill="{t["text"]}">{l2}</text>',
+        f'<text x="14" y="{card_h - 9}" font-family="{MONO}" font-size="10.5" fill="{t["muted"]}">PRIMARY · {esc(repo["lang"].upper())}</text>',
+        f'<text x="{card_w - 14}" y="{card_h - 9}" text-anchor="end" font-family="{MONO}" font-size="10.5" fill="{t["muted"]}">OPEN REPO -&gt;</text>',
+        f'<rect width="{card_w}" height="{card_h}" rx="2" fill="none" stroke="{t["frame"]}" stroke-width="1.7"/>',
+        "</svg>",
+    ]
     return "".join(o)
 
 
@@ -1608,8 +1664,9 @@ def main():
     for theme_name, palette in THEMES.items():
         with open(f"assets/hero-{theme_name}.svg", "w", encoding="utf-8") as fh:
             fh.write(generate_hero_svg(theme_name, palette))
-        with open(f"assets/repos-{theme_name}.svg", "w", encoding="utf-8") as fh:
-            fh.write(generate_repos_svg(theme_name, palette, data["repos"]))
+        for idx, repo in enumerate(data["repos"]):
+            with open(f"assets/repo-{idx + 1}-{theme_name}.svg", "w", encoding="utf-8") as fh:
+                fh.write(generate_repo_card_svg(theme_name, palette, repo, idx))
         with open(f"assets/stack-{theme_name}.svg", "w", encoding="utf-8") as fh:
             fh.write(generate_stack_svg(theme_name, palette, data["languages"]))
 
